@@ -1,0 +1,5 @@
+{
+  "name": "Quize.x",
+  "description": "A dynamic AI-powered quiz application that generates customized challenges across subjects. Powered by Gemini, Quize.x offers a personalized learning experience in English and Tamil.",
+  "requestFramePermissions": []
+}
